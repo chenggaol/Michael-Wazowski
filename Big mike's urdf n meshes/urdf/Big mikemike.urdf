@@ -1,0 +1,683 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="Big mikemike">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.43267 0.95596 1.834"
+        rpy="0 0 0" />
+      <mass
+        value="2.4759" />
+      <inertia
+        ixx="0.0075066"
+        ixy="-2.0598E-08"
+        ixz="1.0715E-07"
+        iyy="0.0063639"
+        iyz="-9.8511E-05"
+        izz="0.00738" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="Right_arm_upper">
+    <inertial>
+      <origin
+        xyz="-0.007687 -0.03185 8.494E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.012856" />
+      <inertia
+        ixx="4.2997E-06"
+        ixy="-5.9802E-12"
+        ixz="5.3496E-12"
+        iyy="4.2591E-07"
+        iyz="-3.8915E-07"
+        izz="4.2257E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Right_arm_upper.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Right_arm_upper.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Right_shoulder"
+    type="continuous">
+    <origin
+      xyz="0.34579 -1.8231 0.95141"
+      rpy="1.8162 0.036957 1.2914" />
+    <parent
+      link="base_link" />
+    <child
+      link="Right_arm_upper" />
+    <axis
+      xyz="0.62754 0.128 -0.76799" />
+  </joint>
+  <link
+    name="Right_arm_lower">
+    <inertial>
+      <origin
+        xyz="-2.3463E-07 -0.029998 9.0777E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.011479" />
+      <inertia
+        ixx="2.5465E-06"
+        ixy="-1.942E-12"
+        ixz="8.4511E-13"
+        iyy="4.3008E-07"
+        iyz="-3.3906E-12"
+        izz="2.5554E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Right_arm_lower.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Right_arm_lower.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Right_elbow"
+    type="continuous">
+    <origin
+      xyz="-0.0076869 -0.061568 -0.00059271"
+      rpy="-0.28852 -1.1669 0.3678" />
+    <parent
+      link="Right_arm_upper" />
+    <child
+      link="Right_arm_lower" />
+    <axis
+      xyz="0.66136 0 0.75007" />
+  </joint>
+  <link
+    name="Right_hand">
+    <inertial>
+      <origin
+        xyz="-0.0057448 -0.0012187 0.02089"
+        rpy="0 0 0" />
+      <mass
+        value="0.011472" />
+      <inertia
+        ixx="2.0681E-06"
+        ixy="-4.8788E-11"
+        ixz="4.5265E-10"
+        iyy="3.058E-06"
+        iyz="1.3711E-08"
+        izz="1.1632E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Right_hand.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Right_hand.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Right_wrist"
+    type="continuous">
+    <origin
+      xyz="-0.00055053 -0.059425 0.00582"
+      rpy="0.49477 -1.3718 1.1004" />
+    <parent
+      link="Right_arm_lower" />
+    <child
+      link="Right_hand" />
+    <axis
+      xyz="0.98008 0.18473 0.072991" />
+  </joint>
+  <link
+    name="Left_arm_upper">
+    <inertial>
+      <origin
+        xyz="0.0148420426286664 -0.0245075157765096 -0.0439676764795205"
+        rpy="0 0 0" />
+      <mass
+        value="0.0128565584921442" />
+      <inertia
+        ixx="4.29976690982054E-06"
+        ixy="-1.07130817358111E-11"
+        ixz="6.65991760277114E-12"
+        iyy="4.25925442369609E-07"
+        iyz="-3.89192080721593E-07"
+        izz="4.22583836068034E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Left_arm_upper.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Left_arm_upper.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Left_shoulder"
+    type="continuous">
+    <origin
+      xyz="0.48397 -1.8115 0.93656"
+      rpy="1.8805 0.2805 -1.6651" />
+    <parent
+      link="base_link" />
+    <child
+      link="Left_arm_upper" />
+    <axis
+      xyz="0.38925 0.15143 -0.9086" />
+  </joint>
+  <link
+    name="Left_arm_lower">
+    <inertial>
+      <origin
+        xyz="0.0208960171991854 -0.0299978075255221 0.00511547893890629"
+        rpy="0 0 0" />
+      <mass
+        value="0.0114790279663259" />
+      <inertia
+        ixx="2.54653149982506E-06"
+        ixy="-7.51151069869177E-12"
+        ixz="2.75671626068699E-12"
+        iyy="4.30079610312663E-07"
+        iyz="-7.70916898264187E-12"
+        izz="2.55542865003801E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Left_arm_lower.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Left_arm_lower.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Left_elbow"
+    type="continuous">
+    <origin
+      xyz="0.004023 -0.050711 -0.026411"
+      rpy="-0.73757 1.2097 -0.61571" />
+    <parent
+      link="Left_arm_upper" />
+    <child
+      link="Left_arm_lower" />
+    <axis
+      xyz="0.97229 0 0.2338" />
+  </joint>
+  <link
+    name="Left_hand">
+    <inertial>
+      <origin
+        xyz="-0.00148772870453273 -0.000526647023131599 0.0216761794249703"
+        rpy="0 0 0" />
+      <mass
+        value="0.0114721388520139" />
+      <inertia
+        ixx="2.06817279872286E-06"
+        ixy="-4.50786434944668E-11"
+        ixz="4.57977790095961E-10"
+        iyy="3.05804723175982E-06"
+        iyz="1.37072986233598E-08"
+        izz="1.16319684045765E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Left_hand.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Left_hand.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Left_wrist"
+    type="continuous">
+    <origin
+      xyz="0.020275 -0.060294 0.0035899"
+      rpy="-0.92276 0.78539 -2.6298" />
+    <parent
+      link="Left_arm_lower" />
+    <child
+      link="Left_hand" />
+    <axis
+      xyz="0.94257 0.24713 -0.2247" />
+  </joint>
+  <link
+    name="Right_leg_upper">
+    <inertial>
+      <origin
+        xyz="0.0137256978693733 -0.0251518620977997 0.0125036553509803"
+        rpy="0 0 0" />
+      <mass
+        value="0.0147697797627991" />
+      <inertia
+        ixx="2.50499677880805E-06"
+        ixy="-4.00062402257545E-12"
+        ixz="-2.25926890577311E-11"
+        iyy="8.42185969730934E-07"
+        iyz="2.57006222570581E-12"
+        izz="2.4891594243119E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Right_leg_upper.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Right_leg_upper.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Right_hip"
+    type="continuous">
+    <origin
+      xyz="0.35834 -1.8188 0.89631"
+      rpy="1.7628 0.036312 0.061267" />
+    <parent
+      link="base_link" />
+    <child
+      link="Right_leg_upper" />
+    <axis
+      xyz="0.73925 0 0.67343" />
+  </joint>
+  <link
+    name="Right_leg_lower">
+    <inertial>
+      <origin
+        xyz="0.0133871982223978 -0.0228655173126988 0.00978322660053088"
+        rpy="0 0 0" />
+      <mass
+        value="0.00918020807528674" />
+      <inertia
+        ixx="1.42875157112516E-06"
+        ixy="1.11761989687192E-11"
+        ixz="-2.63451683692988E-11"
+        iyy="3.74684977714221E-07"
+        iyz="1.5386140307076E-07"
+        izz="1.41073813966197E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Right_leg_lower.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Right_leg_lower.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Right_knee"
+    type="continuous">
+    <origin
+      xyz="0.00050665 -0.045561 0.0026875"
+      rpy="0.083664 -0.018666 0.1031" />
+    <parent
+      link="Right_leg_upper" />
+    <child
+      link="Right_leg_lower" />
+    <axis
+      xyz="0.81261 0 0.5828" />
+  </joint>
+  <link
+    name="Right_foot">
+    <inertial>
+      <origin
+        xyz="9.28735170990791E-08 -0.00986173618990338 0.0283165021651168"
+        rpy="0 0 0" />
+      <mass
+        value="0.0533840074679558" />
+      <inertia
+        ixx="1.6518967440391E-05"
+        ixy="-1.46697553212958E-10"
+        ixz="-3.46448195045772E-11"
+        iyy="2.58723775656053E-05"
+        iyz="4.5889556825314E-07"
+        izz="1.27877442078237E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Right_foot.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Right_foot.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Right_ankle"
+    type="continuous">
+    <origin
+      xyz="0.013388 -0.05 0.0096015"
+      rpy="-0.27679 -0.03911 -0.052635" />
+    <parent
+      link="Right_leg_lower" />
+    <child
+      link="Right_foot" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="Left_leg_upper">
+    <inertial>
+      <origin
+        xyz="0.0165909632476458 -0.0251518371562943 0.0149619669959244"
+        rpy="0 0 0" />
+      <mass
+        value="0.0147697583327329" />
+      <inertia
+        ixx="2.50498931219232E-06"
+        ixy="-3.20437475007327E-12"
+        ixz="-1.98460280991666E-11"
+        iyy="8.42180833873662E-07"
+        iyz="-2.35470854468758E-12"
+        izz="2.48914898717552E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Left_leg_upper.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Left_leg_upper.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Left_hip"
+    type="continuous">
+    <origin
+      xyz="0.47674 -1.8146 0.89212"
+      rpy="1.5024 -0.017071 -0.043394" />
+    <parent
+      link="base_link" />
+    <child
+      link="Left_leg_upper" />
+    <axis
+      xyz="0.74262 0 0.66971" />
+  </joint>
+  <link
+    name="Left_leg_lower">
+    <inertial>
+      <origin
+        xyz="0.0114799855482146 -0.0228655203796941 0.00865352125115448"
+        rpy="0 0 0" />
+      <mass
+        value="0.00918021966472193" />
+      <inertia
+        ixx="1.42875174494749E-06"
+        ixy="1.16991272631664E-11"
+        ixz="-2.67581032633878E-11"
+        iyy="3.74685226111914E-07"
+        iyz="1.53861564030048E-07"
+        izz="1.41073831275381E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Left_leg_lower.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Left_leg_lower.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Left_knee"
+    type="continuous">
+    <origin
+      xyz="0.0049496 -0.042159 0.0072177"
+      rpy="0.28735 0.032744 -0.037666" />
+    <parent
+      link="Left_leg_upper" />
+    <child
+      link="Left_leg_lower" />
+    <axis
+      xyz="0.80463 0 0.59377" />
+  </joint>
+  <link
+    name="Left_foot">
+    <inertial>
+      <origin
+        xyz="9.28735134908543E-08 -0.00986173618991459 0.028316502165121"
+        rpy="0 0 0" />
+      <mass
+        value="0.0533840074679549" />
+      <inertia
+        ixx="1.65189674403904E-05"
+        ixy="-1.4669755306104E-10"
+        ixz="-3.46448198163577E-11"
+        iyy="2.58723775656046E-05"
+        iyz="4.58895568252932E-07"
+        izz="1.27877442078237E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Left_foot.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Big mikemike/meshes/Left_foot.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Left_ankle"
+    type="continuous">
+    <origin
+      xyz="0.01148 -0.05 0.0084718"
+      rpy="-0.21963 0.017927 0.019291" />
+    <parent
+      link="Left_leg_lower" />
+    <child
+      link="Left_foot" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+</robot>
